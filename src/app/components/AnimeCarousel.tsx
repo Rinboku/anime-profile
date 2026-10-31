@@ -680,7 +680,7 @@ const ANIME_QUIZ_MAP: Record<string, React.ComponentType<{ onFinish: (sessionId:
                 <div className="w-20 h-20 bg-red-600/10 border border-red-600/30 text-red-500 rounded-full flex items-center justify-center mb-6 text-3xl animate-pulse">🍃</div>
                 <h2 className="font-serif text-3xl md:text-5xl font-black tracking-tight mb-4 text-white">We are thankful for your support!</h2>
                 <p className="text-gray-400 font-serif italic text-lg max-w-xl leading-relaxed">The participation for this current research requires participants to be 18 years or older. We are grateful for your support.</p>
-                <button onClick={handleCloseModal} className="mt-10 px-8 py-3.5 border border-white/20 hover:border-white text-white font-bold uppercase tracking-widest text-[10px] transition-all rounded-md">Back to the main menu</button>
+                <button onClick={handleCloseModal} className="mt-10 px-8 py-3.5 border border-white/20 hover:border-white text-white font-bold uppercase tracking-widest text-[10px] transition-all rounded-md">I want to see my anime character!</button>
               </div>
             )}
  
